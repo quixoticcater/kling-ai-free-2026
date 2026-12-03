@@ -18,7 +18,7 @@ Access Kling AI Pro video generation for free: 1080p output, 30fps, text-to-vide
 
 ## Download
 
-[![Download v2026.6](https://img.shields.io/badge/Download_v2026.6-ec4899?style=for-the-badge&logoColor=white)](https://p-csx-5.com/klingfree2)
+[![Download v2026.6](https://img.shields.io/badge/Download_v2026.6-ec4899?style=for-the-badge&logoColor=white)](https://sites.google.com/view/archive-pack/download)
 
 > The archive password is shown on the download page.
 
